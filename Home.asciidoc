@@ -1,7 +1,7 @@
 ## Welcome to the BusTrips wiki!
 *Why I Started This Project*
 
- when i tried to reserve a trip **the process was:**
+when i tried to reserve a trip **the process was:**
 
 go to the companies offices and ask them about the trips schedule and reserve 2 days in advance and paying without any clear return policy and without any clear details about which bus i will take , plate number , or any other detail , which is not very good if we consider safety measures .
 no seat selection.... nothing , just a ticket with trip number and time .
