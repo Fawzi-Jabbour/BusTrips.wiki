@@ -26,8 +26,15 @@ I store me reservation in tables so i can get insights from them for short/term 
 --------------------------------------------------------------
                                                         *Defining Scenarios*
 AS MEMBER :
-I want to travel to DAM so i learned about the company the provide a membership with discounts and offers so i decided to signup with them i provided my fullname,age,and national id number , they provided a card with information and they asked my for a fee in exchange for discount on my first trip and they asked me i want to pay and add the money as ballance in my account , so when i want to travel i dont need to pay in cash when abroad .
-later i want to reserve i opened there schedule and entered my card number they asked my for my conifrmation i confirmed then they send the ticket details as pdf (already i have an balance in my account so they asked me before confirming  if i want to use the balance or pay in cash when i arrive to the bus station)
+I want to travel to DAM so i learned about the company the provide a membership with discounts and offers so i decided to signup with them
+i provided my fullname,age,and national id number , 
+they provided a card with information and they asked my for a fee in exchange for discount on my first trip and 
+they asked me i want to pay and add the money as ballance
+in my account , so when i want to travel i dont need to pay in cash when abroad .
+later i want to reserve i opened there schedule and entered my card number they asked my for my conifrmation 
+i confirmed then they send the ticket details as pdf
+_ (already i have an balance in my account so they asked me before confirming  if i want to use the balance_
+ _or pay in cash when i arrive to the bus station)_
 --------------------
 AS NON-MEMBER:
 I saw the schedule i went to the office asked them for reservation and provided details like full name, age,.....
