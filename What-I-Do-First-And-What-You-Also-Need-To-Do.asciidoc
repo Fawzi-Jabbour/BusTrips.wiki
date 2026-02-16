@@ -1,0 +1,47 @@
+**AS I ALWAYS DO AT FIRST:**
+
+I wrote what happens and start thinking about How the process will be if there is a ticket reservation system.
+
+
+*AS COMPANY:* _(the core interest)_
+
+I am a bus traveling company,
+
+I have buses and i deliver passengers to there destination (1)
+
+the passengers maybe our long term customer or a regular passenger. (2)
+_________________
+
+(1) I need details about my buses each bus its plate number, its number,description,seats,status,and on which destination its operate.
+
+(2) A long term customer mean there is a type of membership
+systems (come with discounts , gifts ....etc) and he can put money on his card to pay with this balance instead of cash paying (the paying for trips happens with cash because we dont have online paying services)
+_________________
+I schedule trips on my site which a member can reserve,the non passengers should provide fullname , national id number, age and any medical situation can cause something while traveling(to be ready for any situation and low the risk) 
+
+- this details are provided automatically for members because they have already provided them when signing up,
+
+I store me reservation in tables so i can get insights from them for short/term decisions .
+
+--------------------------------------------------------------
+                                                        *Defining Scenarios*
+AS MEMBER :
+I want to travel to DAM so i learned about the company the provide a membership with discounts and offers so i decided to signup with them i provided my fullname,age,and national id number , they provided a card with information and they asked my for a fee in exchange for discount on my first trip and they asked me i want to pay and add the money as ballance in my account , so when i want to travel i dont need to pay in cash when abroad .
+later i want to reserve i opened there schedule and entered my card number they asked my for my conifrmation i confirmed then they send the ticket details as pdf (already i have an balance in my account so they asked me before confirming  if i want to use the balance or pay in cash when i arrive to the bus station)
+--------------------
+AS NON-MEMBER:
+I saw the schedule i went to the office asked them for reservation and provided details like full name, age,.....
+and payed in advance and got a paper ticket
+------------------------------------------------------
+thoughts: how as a company i would confirm the reservations :
+i thought that a qr code on ticket . but idont want my member to hold card and ticket so the qr's will read different details 
+and i limit member reservation to 2 to avoid over reservation
+----------------------------------
+AS A LOGESTIC EMPLOYEE: 
+i schedule trips base on our daily limit trips to each destination and how many buses we have / i also review our weekly reservations to schedule additional trips 
+----------------------------
+AS A RESERVATION EMPLOYEE :
+I recieve reservation requests i confirm it, i recieve membership request and add members .
+-------------------------
+AS LOGESTIC MANAGER :
+i can add buses, make decions about discounts for members 
