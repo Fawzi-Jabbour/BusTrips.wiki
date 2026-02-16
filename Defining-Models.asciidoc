@@ -1,0 +1,27 @@
+*DEFINING MODELS :*
+
+*1-BUS:* Each bus need to have plate number , bus number , description ,  seat capacity , status (active,in mentanace).
+
+*2-Seat:* it is a seperate model because we need to do operations to avoid duplicate reservation and seat selecting for members.
+
+*3-Destination:* name, code (also act as origin)
+---- 
+dont need to add origin -  name "Destination" maybe confusing at first but every origin is also a destination
+----
+*4-Trip:* origin , destination , departure date , arrival date , bus number , seat available , status , price
+
+*5-MemberShipPlan:* name , discount percentage , MaxReservation  
+----
+having plan  remove the complication of assigning discounts to each customer.
+so every customer automaticly have membership plan as tier 1 and 
+each tier have discount percentage and give maxreservation(to avoid over reserving)
+----
+*6-Member:* full name , national card id , memberShipPlan , card id , age , has amedical condition(boolean to validating) , the decription of his medical condition , reservation(s)
+----
+card id is generated a combination of his first char in his name and date created with the last 3 digit of his id card
+----
+
+
+*7-Passenger(not member)* : full name , age, nationalid ,  has amedical condition(boolean to validating) , the decription of his medical condition, reservation and limited to one.
+
+*8-Reservation*:  passenger/customer , trip , seat , paymentmethod ,payment status , created at
