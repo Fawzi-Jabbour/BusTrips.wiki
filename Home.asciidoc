@@ -1,0 +1,15 @@
+## Welcome to the BusTrips wiki!
+*Why I Started This Project*
+
+I was planning to travel to Damascus and the most money saving option was the bus.
+
+so when i tried to reserve a trip **the process was:**
+
+go to the companies offices and ask them about the trips schedule and reserve 2 days in advance and paying without any clear return policy and without any clear details about which bus i will take , plate number , or any other detail , which is not very good if we consider safety measures .
+no seat selection.... nothing , just a ticket with trip number and time .
+
+so we are in 2026 and i am junior software engineer, and this type of real life problems attract my attention so i decided to build a bus ticket reservation system.
+
+
+**and i thought what if i write a documentation for my journey in developing this project .**
+
