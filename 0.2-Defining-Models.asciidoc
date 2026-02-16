@@ -8,7 +8,7 @@
 ---- 
 dont need to add origin -  name "Destination" maybe confusing at first but every origin is also a destination
 ----
-*4-Trip:* origin , destination , departure date , arrival date , bus number , seat available , status , price
+*4-Trip:* origin , destination , departure date , bus number , seat available , status , price
 
 *5-MemberShipPlan:* name , discount percentage , MaxReservation  
 ----
