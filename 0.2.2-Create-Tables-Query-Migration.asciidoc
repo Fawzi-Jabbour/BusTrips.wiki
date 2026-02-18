@@ -165,3 +165,11 @@ CREATE TABLE reservations (
 );
 
 ----
+
+and you may notice i add validation on database level example 
+----
+    CONSTRAINT age_check CHECK (age > 0),
+
+    CONSTRAINT balance_check CHECK (balance >= 0)
+----
+to insure there are validations even on database layer as professional practise
