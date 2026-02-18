@@ -1,0 +1,60 @@
+After Defining The DataBase and it's Tables.
+
+We need to Define The Entities 
+
+-In Entities we define each model as class in Entities Package as  "each Entity = Model" .
+
+-We Link each Entity to there matching Table and Define each column as field also we map the relations. 
+
+-we add constraints on class fields to match the constraints on table in database .
+
+-for status we define Enums .
+
+
+Example : 
+----
+Bus Entity 
+
+@Entity
+@Setter
+@Getter
+@Table(name = "buses")
+public class Bus {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "id")
+    private int id;
+
+    @Column(name = "plate_number",nullable = false)
+    private Long plateNumber;
+
+    @Column(name = "bus_number",nullable = false)
+    private int busNumber;
+
+    @Column(name = "description")
+    private String description;
+
+    @Column(name = "seat_capacity",nullable = false)
+    private int seatCapacity;
+
+    @Enumerated(EnumType.STRING)
+    @Column(name = "status",nullable = false)
+    private BusStatus status;
+
+    @Column(name = "created_at",updatable = false)
+    private LocalDateTime createdAt;
+
+    @PrePersist
+    public void prePersist() {
+        this.createdAt = LocalDateTime.now();
+    }
+}
+----
+for status we have BusStatus Enum : 
+----
+public enum BusStatus {
+    ACTIVE,
+    MENTENANCE
+}
+----
